@@ -1,0 +1,72 @@
+body{
+    background-color: #f4eee0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Georgia', serif;
+}
+body::before, body::after {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background-image: url('imgs/515B04D1-E996-498A-917D-C6BE27AAFA29.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.4;
+    z-index: -1;
+    pointer-events: none;
+    animation: sway 7s ease-in-out infinite alternate;
+}
+body::before {
+    left: 20px;
+    top: 20px;
+    transform-origin: top left;
+}
+body::after {
+    right: 20px;
+    bottom: 20px;
+    transform-origin: bottom right;
+    animation-delay: -3.5s;
+}
+@keyframes sway {
+    0% { transform: rotate(-5deg); }
+    100% { transform: rotate(5deg); }
+}
+.card{
+    background: white;
+    padding: 3rem;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #5d4037;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+p{
+    font-size: 1.25rem;
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.signature{
+    margin-top: 3rem;
+    font-style: italic;
+    color: #8d6e63;
+}
+
+.card{
+    animation: fadeIn 1.5s ease-out;
+}
+@keyframes fadeIn {
+    from{opacity: 0; transform: translateY(20px);}
+    to{opacity: 1; transform: translateY(0);}
+}
